@@ -1,4 +1,5 @@
 Welcome to the cle.ch_ThunderBorg_Arduino_Class wiki!
+Das ganze Projekt ist noch in Arbeit. Es wird mit Hochdruck daran gearbeitet.
 
 Installation:
 - Thunderborg verbinden mit einem 3.3V Arduino (GND/VCC/SDA/DCL)
