@@ -1,4 +1,4 @@
-Welcome to the cle.ch_ThunderBorg_Arduino_Class wiki!
+ThunderBorg Arduino Class wiki! (www.cle.ch)
 
 Das ganze Projekt ist noch in Arbeit. Es wird mit Hochdruck daran gearbeitet.
 Fragen, Tipp's, Anregungen gerne per Issues oder Mail senden pr@cle.ch
