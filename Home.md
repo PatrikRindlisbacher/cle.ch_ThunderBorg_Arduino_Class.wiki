@@ -8,6 +8,7 @@ Installation:
 - Thunderborg verbinden mit einem 3.3V Arduino I2C (GND/VCC/SDA/DCL)
 - Speisung und Motor am Thunderborg anschliessen
 - Download und kopieren nach ....Documents\Arduino\libraries
+- Bespiele öffnen, auf den Arduino laden und Freude haben.
 
 ![Foto](https://user-images.githubusercontent.com/39780457/71647295-f149a800-2cf4-11ea-9848-ffe07bf04579.png)
 
