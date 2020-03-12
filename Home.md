@@ -10,7 +10,7 @@ Installation:
 - Download und kopieren nach ....Documents\Arduino\libraries
 - Bespiele öffnen, auf den Arduino laden und Freude haben.
 - Für Boards mit zwei I2C Kanälen (Bsp. Arduino Due) Librarie anpassen auf Wire1 
-- Für Boards ohne Pullup's Widerstände SDA & SCL mit Bsp. 4.7K auf +3.3V
+- Für Boards ohne Pullup's !!  Widerstände SDA & SCL mit Bsp. 4.7K auf +3.3V anbringen
 
 ![Foto](https://user-images.githubusercontent.com/39780457/71647295-f149a800-2cf4-11ea-9848-ffe07bf04579.png)
 
